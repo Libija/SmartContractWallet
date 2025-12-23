@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.33+commit.64118f21"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"name": "NotAllowed",
+				"type": "error"
+			},
+			{
+				"inputs": [],
+				"name": "aFunction",
+				"outputs": [],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ExampleTryCatch.sol": "ExampleTryCatch"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ExampleTryCatch.sol": {
+			"keccak256": "0x6aed59ae9eebade9f152b2bca3cc65a5d4b19c9de712b8442fe8c016348cfb6f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1e2fe23c87e6eb801a35ba899b99e2a3474cf57d9941c7bc2431ef9848023eb0",
+				"dweb:/ipfs/QmTeZJdUQHYLb7kguby8HP2d3ueoFXSqbbpVZENYqaKzjU"
+			]
+		}
+	},
+	"version": 1
+}

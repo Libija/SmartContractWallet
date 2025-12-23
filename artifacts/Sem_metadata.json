@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ExampleSendTransfer.sol": "Sem"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ExampleSendTransfer.sol": {
+			"keccak256": "0xc598e4c26af858eae6b46723924353136dbbd6dfc104eb520241dc121fcdf085",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://2b97140c5f32499897b1da65bfe582d41fceca8df4a931639d66b8c28f54a5e1",
+				"dweb:/ipfs/Qmd3XtcA2GAAg8RwUPc2HFqYHWAMM2xPXMSATUqg7rw1z7"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,63 @@
+{
+	"compiler": {
+		"version": "0.8.33+commit.64118f21"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "balance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/ExampleSendTransfer.sol": "ReceiverNoAction"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/ExampleSendTransfer.sol": {
+			"keccak256": "0x0236b8db89860503654a2a6e8ea61d5ed76e70b6e9241db70545c5d6e208f11f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://6ba1d7bcb4dee1e470c9e9cd2a30751fa1a7b8ad7f17695d1fc71882fd62eb4c",
+				"dweb:/ipfs/QmPgWe5vbBPyLHQvG2S24psFUjurKGGQjzWj7w3rS22cTJ"
+			]
+		}
+	},
+	"version": 1
+}
